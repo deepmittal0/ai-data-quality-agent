@@ -1,5 +1,7 @@
 # AI Data-Quality Agent
 
+![Where is the data missing? Divide missing values by total rows, then rank the fields by their missing percentage. field: email   ·   missing pct: 15.0](assets/project-illustration.jpg)
+
 **Portfolio project #42**  
 **Target roles:** AI  
 **Suggested stack:** Python, SQL, LLM API
