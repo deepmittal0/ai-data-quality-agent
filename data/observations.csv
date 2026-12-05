@@ -1,0 +1,5 @@
+batch,field,missing,total,limit_pct
+before,email,4,20,5
+before,region,1,20,5
+after,email,1,20,5
+after,region,0,20,5

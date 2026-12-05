@@ -1,0 +1,1 @@
+The per-field limit_pct column in data/observations.csv configures the missing-value threshold. A rate greater than the configured limit fails. A zero denominator requires review. Compare before and after rows by field.

@@ -1,0 +1,33 @@
+{
+  "metrics": {
+    "Before failures": 1,
+    "After failures": 0,
+    "After checks": 2
+  },
+  "rows": [
+    {
+      "batch": "before",
+      "field": "email",
+      "missing_pct": 20.0,
+      "result": "fail"
+    },
+    {
+      "batch": "after",
+      "field": "email",
+      "missing_pct": 5.0,
+      "result": "pass"
+    },
+    {
+      "batch": "before",
+      "field": "region",
+      "missing_pct": 5.0,
+      "result": "pass"
+    },
+    {
+      "batch": "after",
+      "field": "region",
+      "missing_pct": 0.0,
+      "result": "pass"
+    }
+  ]
+}

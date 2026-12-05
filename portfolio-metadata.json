@@ -1,0 +1,14 @@
+{
+  "description": "Ranks dataset fields by their share of missing values so analysts can investigate the largest gaps first.",
+  "topics": [
+    "data-quality",
+    "validation",
+    "rule-engine",
+    "data-operations",
+    "python",
+    "sql",
+    "portfolio-project"
+  ],
+  "social_preview": "assets/social-preview.png",
+  "source_revision": "5c2392cd12bbb39cbc31dfd7a9ff6cf85910059d"
+}
